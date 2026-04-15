@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herman's Plumbing — Trusted Oklahoma Plumbers</title>
+  <meta name="description" content="Herman's Plumbing delivers fast, reliable plumbing services across Oklahoma. Licensed, insured, and available for same-day service and emergencies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../template/style.css" />
+  <style>
+    :root {
+      --brand: #1d4ed8;
+      --brand-dark: #1e40af;
+      --brand-light: #eff6ff;
+    }
+    .btn-primary { box-shadow: 0 4px 14px rgba(29,78,216,0.35); }
+  </style>
+</head>
+<body>
+  <!-- PageLift Payment Banner -->
+  <div id="pl-banner" style="position:sticky;top:0;z-index:9999;background:#1e293b;color:#fff;text-align:center;padding:12px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;font-family:Inter,sans-serif;font-size:14px;box-shadow:0 2px 12px rgba(0,0,0,0.3);">
+    <span>&#128064; <strong>This is your free PageLift preview.</strong> Love what you see?</span>
+    <a href="https://buy.stripe.com/test_6oU7sKgPW62L4xY1khgUM00" target="_blank" rel="noopener" style="background:#22c55e;color:#fff;text-decoration:none;padding:8px 20px;border-radius:6px;font-weight:700;font-size:14px;white-space:nowrap;">&#x1F4B3; Pay $500 &mdash; Get It Live</a>
+    <button onclick="document.getElementById('pl-banner').style.display='none'" style="background:none;border:none;color:rgba(255,255,255,0.5);cursor:pointer;font-size:18px;line-height:1;padding:0 4px;" aria-label="Close">&times;</button>
+  </div>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">
+        <div class="nav__logo-icon">H</div>
+        Herman's Plumbing
+      </a>
+      <ul class="nav__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a href="tel:+14055550199" class="btn btn-outline">(405) 555-0199</a>
+        <a href="#contact" class="btn btn-primary">Get a Quote</a>
+      </div>
+      <button class="nav__hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Oklahoma's trusted plumbers · Licensed &amp; insured
+        </div>
+        <h1 class="hero__heading">
+          Oklahoma plumbing done <em>right</em> — fast service, honest pricing
+        </h1>
+        <p class="hero__subheading">
+          Herman's Plumbing has been keeping Oklahoma homes and businesses flowing for years.
+          From leaky faucets to complete pipe replacements — licensed plumbers, upfront pricing,
+          and same-day service when you need it most.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn-primary">Book a Service Call</a>
+          <a href="tel:+14055550199" class="btn btn-outline">Call (405) 555-0199</a>
+        </div>
+        <div class="hero__trust">
+          <div class="hero__trust-avatars"><span>A</span><span>B</span><span>C</span><span>D</span></div>
+          Trusted by Oklahoma homeowners and contractors
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__card">
+          <div class="hero__card-header">
+            <div class="hero__card-avatar"></div>
+            <div>
+              <div class="hero__card-name">Herman, Owner &amp; Master Plumber</div>
+              <div class="hero__card-role">Licensed Master Plumber · Oklahoma</div>
+            </div>
+          </div>
+          <div class="hero__stat-grid">
+            <div class="hero__stat"><div class="hero__stat-value">Licensed</div><div class="hero__stat-label">Master Plumber</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">Same</div><div class="hero__stat-label">Day Service</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">24/7</div><div class="hero__stat-label">Emergency Line</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">4.8★</div><div class="hero__stat-label">Google Rating</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="logos">
+    <div class="container">
+      <p class="logos__label">Certified &amp; trusted</p>
+      <div class="logos__row">
+        <span class="logos__item">OK Licensed Master Plumber</span>
+        <span class="logos__item">Fully Insured</span>
+        <span class="logos__item">Same-Day Service</span>
+        <span class="logos__item">Free Estimates</span>
+        <span class="logos__item">24/7 Emergency</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services__header">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-heading">Complete plumbing services for Oklahoma homes &amp; businesses</h2>
+        <p class="section-subheading">Drips, clogs, broken pipes, water heaters — Herman's Plumbing handles it all with the experience and equipment to get your plumbing right the first time.</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">🔧</div>
+          <h3 class="service-card__title">Repairs &amp; Maintenance</h3>
+          <p class="service-card__desc">Leaky faucets, running toilets, burst pipes, and dripping fixtures — fast diagnosis and lasting repairs with upfront pricing.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🌊</div>
+          <h3 class="service-card__title">Drain Cleaning &amp; Clearing</h3>
+          <p class="service-card__desc">Slow drains, backed-up sinks, main line clogs — we clear them all with professional equipment, including hydro-jetting when needed.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">♨️</div>
+          <h3 class="service-card__title">Water Heater Service</h3>
+          <p class="service-card__desc">Repair, replacement, or upgrade to a high-efficiency tankless system. All major brands — same-day installation available.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🏠</div>
+          <h3 class="service-card__title">Remodeling &amp; Installation</h3>
+          <p class="service-card__desc">Bathroom and kitchen plumbing for remodels, additions, and new construction. Rough-in through finish, done to code.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">💧</div>
+          <h3 class="service-card__title">Sewer &amp; Water Line</h3>
+          <p class="service-card__desc">Main sewer line inspections, repairs, and replacement. Water line replacement and pressure issues resolved with lasting solutions.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🚨</div>
+          <h3 class="service-card__title">24/7 Emergency Plumbing</h3>
+          <p class="service-card__desc">Burst pipe at 2am? We pick up. Emergency plumbing response across Oklahoma — fast, professional, and reliable when it matters most.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__visual">
+        <div class="about__image-wrap"><span class="about__image-placeholder">🔩</span></div>
+        <div class="about__badge">
+          <div class="about__badge-value">OK</div>
+          <div class="about__badge-label">Licensed Master<br/>Plumber</div>
+        </div>
+      </div>
+      <div class="about__content">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-heading">Oklahoma plumbing done with pride and professionalism</h2>
+        <p class="section-subheading">Herman's Plumbing was founded on a simple belief: Oklahoma families deserve a plumber they can actually trust. No overselling, no scare tactics — just honest assessment, fair pricing, and quality work that holds up.</p>
+        <ul class="about__list">
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>Written quote before every job</strong> — you approve the price, then we start.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>Oklahoma licensed master plumber</strong> on every job — not just a helper.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>1-year warranty on all work</strong> — we stand behind everything we do.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>Clean, respectful service</strong> — we protect your home and clean up after ourselves.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials__header">
+        <span class="section-label">Reviews</span>
+        <h2 class="section-heading">What Oklahoma customers say</h2>
+        <p class="section-subheading" style="margin-inline:auto">We earn every review by doing the work right. Here's what our customers have to say.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"Had a slab leak and was dreading the cost. Herman came out, gave me a clear explanation and a fair quote, fixed it right the first time. Honest and professional from start to finish."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">CH</div><div><div class="testimonial-card__name">Craig H.</div><div class="testimonial-card__title">Slab leak repair, Oklahoma City</div></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"Water heater died on a Friday night. Herman had a new one installed Saturday morning. Fair price, clean install, and walked us through the new system before leaving. Outstanding service."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">TK</div><div><div class="testimonial-card__name">Teresa K.</div><div class="testimonial-card__title">Emergency water heater replacement</div></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"Used Herman's for the plumbing in our kitchen remodel. On time, on budget, passed inspection first time. Our contractor says he's the only plumber he'll recommend to clients."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">BL</div><div><div class="testimonial-card__name">Beth L.</div><div class="testimonial-card__title">Kitchen remodel plumbing</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container cta__inner">
+      <div class="cta__content">
+        <h2 class="cta__heading">Ready to get your plumbing fixed right?</h2>
+        <p class="cta__subheading">Call us now for same-day service, or fill out the form and we'll get back to you within 2 hours. Emergency line available 24/7.</p>
+        <div class="cta__actions">
+          <a href="tel:+14055550199" class="btn btn-primary">📞 Call (405) 555-0199</a>
+          <a href="https://hermansplumbing.com/contact" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.35)">Contact Us</a>
+        </div>
+      </div>
+      <div class="cta__form">
+        <div class="cta__form-title">Book a Service Call</div>
+        <form action="#" method="POST">
+          <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="Jane Smith" required /></div>
+          <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="(405) 555-0000" /></div>
+          <div class="form-group"><label for="service">Service Needed</label><select id="service" name="service"><option value="">Select a service...</option><option>Leak Repair</option><option>Drain Cleaning</option><option>Water Heater</option><option>Remodel / Installation</option><option>Sewer / Water Line</option><option>Emergency</option><option>Other</option></select></div>
+          <div class="form-group"><label for="message">Describe the Issue</label><textarea id="message" name="message" placeholder="What's happening with your plumbing? Location, symptoms, urgency..."></textarea></div>
+          <button type="submit" class="btn btn-primary">Request Service →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo"><div class="footer__logo-icon">H</div>Herman's Plumbing</div>
+          <p class="footer__tagline">Oklahoma's trusted plumbers — licensed, insured, and committed to honest work at fair prices.</p>
+        </div>
+        <div class="footer__col"><div class="footer__col-title">Services</div><ul><li><a href="#services">Repairs</a></li><li><a href="#services">Drain Cleaning</a></li><li><a href="#services">Water Heaters</a></li><li><a href="#services">Remodeling</a></li><li><a href="#services">Emergency</a></li></ul></div>
+        <div class="footer__col"><div class="footer__col-title">Company</div><ul><li><a href="#about">About Us</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div class="footer__col"><div class="footer__col-title">Contact</div><ul><li><a href="tel:+14055550199">(405) 555-0199</a></li><li><a href="#">Oklahoma</a></li><li><a href="#">Mon–Sat: 7am–7pm</a></li><li><a href="#">24/7 Emergency</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Herman's Plumbing. All rights reserved.</span>
+        <span class="footer__credit">Website redesign by <a href="https://pagelift.co" target="_blank" rel="noopener">PageLift</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 10); });
+  </script>
+</body>
+</html>

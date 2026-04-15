@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wayne's Garage Inc — Philadelphia's Trusted Auto Repair Shop</title>
+  <meta name="description" content="Wayne's Garage Inc has been serving Philadelphia drivers for 39 years. Expert auto repair, honest pricing, and work you can trust." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../template/style.css" />
+  <style>
+    :root {
+      --brand: #d97706;
+      --brand-dark: #b45309;
+      --brand-light: #fffbeb;
+    }
+    .btn-primary { box-shadow: 0 4px 14px rgba(217,119,6,0.35); }
+  </style>
+</head>
+<body>
+  <!-- PageLift Payment Banner -->
+  <div id="pl-banner" style="position:sticky;top:0;z-index:9999;background:#1e293b;color:#fff;text-align:center;padding:12px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;font-family:Inter,sans-serif;font-size:14px;box-shadow:0 2px 12px rgba(0,0,0,0.3);">
+    <span>&#128064; <strong>This is your free PageLift preview.</strong> Love what you see?</span>
+    <a href="https://buy.stripe.com/test_6oU7sKgPW62L4xY1khgUM00" target="_blank" rel="noopener" style="background:#22c55e;color:#fff;text-decoration:none;padding:8px 20px;border-radius:6px;font-weight:700;font-size:14px;white-space:nowrap;">&#x1F4B3; Pay $500 &mdash; Get It Live</a>
+    <button onclick="document.getElementById('pl-banner').style.display='none'" style="background:none;border:none;color:rgba(255,255,255,0.5);cursor:pointer;font-size:18px;line-height:1;padding:0 4px;" aria-label="Close">&times;</button>
+  </div>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">
+        <div class="nav__logo-icon">W</div>
+        Wayne's Garage Inc
+      </a>
+      <ul class="nav__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a href="tel:+12155550199" class="btn btn-outline">(215) 555-0199</a>
+        <a href="#contact" class="btn btn-primary">Book Service</a>
+      </div>
+      <button class="nav__hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Serving Philadelphia drivers for 39 years
+        </div>
+        <h1 class="hero__heading">
+          Philadelphia's most <em>trusted</em> auto shop,<br/>since 1985
+        </h1>
+        <p class="hero__subheading">
+          Wayne's Garage has kept Philly cars on the road for nearly four decades.
+          Honest diagnostics, fair pricing, and certified mechanics who explain everything
+          before they touch your vehicle. No surprises, no upsells.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn-primary">Schedule a Service</a>
+          <a href="tel:+12155550199" class="btn btn-outline">Call (215) 555-0199</a>
+        </div>
+        <div class="hero__trust">
+          <div class="hero__trust-avatars"><span>A</span><span>B</span><span>C</span><span>D</span></div>
+          Trusted by thousands of Philadelphia families
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__card">
+          <div class="hero__card-header">
+            <div class="hero__card-avatar"></div>
+            <div>
+              <div class="hero__card-name">Wayne, Owner &amp; Master Tech</div>
+              <div class="hero__card-role">ASE Certified · 39 Years Experience</div>
+            </div>
+          </div>
+          <div class="hero__stat-grid">
+            <div class="hero__stat"><div class="hero__stat-value">39+</div><div class="hero__stat-label">Years in Business</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">ASE</div><div class="hero__stat-label">Certified Mechanics</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">Same</div><div class="hero__stat-label">Day Estimates</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">4.7★</div><div class="hero__stat-label">Google Rating</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="logos">
+    <div class="container">
+      <p class="logos__label">Certified &amp; trusted</p>
+      <div class="logos__row">
+        <span class="logos__item">ASE Certified</span>
+        <span class="logos__item">A+ BBB Rated</span>
+        <span class="logos__item">All Makes &amp; Models</span>
+        <span class="logos__item">Domestic &amp; Import</span>
+        <span class="logos__item">Free Estimates</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services__header">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-heading">Complete auto care under one roof</h2>
+        <p class="section-subheading">From routine oil changes to complex engine rebuilds, our certified mechanics handle it all. Every repair comes with a written estimate and our satisfaction guarantee.</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">🔧</div>
+          <h3 class="service-card__title">General Repairs &amp; Maintenance</h3>
+          <p class="service-card__desc">Oil changes, brakes, tune-ups, belts, and hoses — routine service done right to keep your car running strong.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🚗</div>
+          <h3 class="service-card__title">Engine &amp; Transmission</h3>
+          <p class="service-card__desc">Full engine diagnostics, rebuilds, and transmission service for all makes and models — domestic and import.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">❄️</div>
+          <h3 class="service-card__title">AC &amp; Heating Systems</h3>
+          <p class="service-card__desc">Stay comfortable year-round. We diagnose and repair AC systems, heater cores, and climate control issues.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🛞</div>
+          <h3 class="service-card__title">Tires &amp; Alignment</h3>
+          <p class="service-card__desc">New tire sales, rotation, balancing, and precision wheel alignment to maximize your tread life and fuel economy.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">💡</div>
+          <h3 class="service-card__title">Electrical &amp; Diagnostics</h3>
+          <p class="service-card__desc">Check engine light on? We run thorough OBD diagnostics and explain exactly what's going on in plain English.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🔍</div>
+          <h3 class="service-card__title">Pre-Purchase Inspections</h3>
+          <p class="service-card__desc">Buying a used car? Let us inspect it first. Our 50-point inspection can save you from an expensive mistake.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__visual">
+        <div class="about__image-wrap"><span class="about__image-placeholder">🔩</span></div>
+        <div class="about__badge">
+          <div class="about__badge-value">39+</div>
+          <div class="about__badge-label">Years Keeping<br/>Philly Moving</div>
+        </div>
+      </div>
+      <div class="about__content">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-heading">A family shop built on honesty and hard work</h2>
+        <p class="section-subheading">Wayne started this shop in 1985 with one lift, one toolbox, and a promise: never charge for work that doesn't need doing. Nearly four decades later, that promise still drives everything we do.</p>
+        <ul class="about__list">
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>Written estimate before every job</strong> — you approve it, we start it.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>No unnecessary upsells</strong> — we fix what needs fixing and nothing more.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>12-month / 12,000-mile warranty</strong> on all parts and labor.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>Family owned and operated</strong> — Wayne's son Mike is now a certified tech here too.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials__header">
+        <span class="section-label">Reviews</span>
+        <h2 class="section-heading">Philly drivers trust Wayne's Garage</h2>
+        <p class="section-subheading" style="margin-inline:auto">Don't take our word for it — here's what real customers have to say.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"I've taken every car I've owned to Wayne's for 15 years. They're honest, fast, and have never tried to oversell me on anything. That's rare in this business."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">JT</div><div><div class="testimonial-card__name">James T.</div><div class="testimonial-card__title">Customer for 15 years, Northeast Philly</div></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"Wayne's diagnosed a problem two other shops missed. Fixed it same day, cost less than the other quotes, and my car has been perfect ever since. This is THE shop."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">SR</div><div><div class="testimonial-card__name">Sandra R.</div><div class="testimonial-card__title">South Philly resident</div></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"Brought my 2007 Honda in for brakes and Wayne noticed my CV boot was torn too. Showed me, priced it fairly, fixed both same day. Couldn't ask for more transparency."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">BM</div><div><div class="testimonial-card__name">Brian M.</div><div class="testimonial-card__title">Regular customer, West Philly</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container cta__inner">
+      <div class="cta__content">
+        <h2 class="cta__heading">Ready to get your car fixed right?</h2>
+        <p class="cta__subheading">Call us to schedule service or drop off your car anytime during business hours. We'll call you with an estimate before any work begins.</p>
+        <div class="cta__actions">
+          <a href="tel:+12155550199" class="btn btn-primary">📞 Call (215) 555-0199</a>
+          <a href="https://www.waynesgarageinc.net/contact" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.35)">Email Us</a>
+        </div>
+      </div>
+      <div class="cta__form">
+        <div class="cta__form-title">Book a Service Appointment</div>
+        <form action="#" method="POST">
+          <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="Jane Smith" required /></div>
+          <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="(215) 555-0000" /></div>
+          <div class="form-group"><label for="service">Service Needed</label><select id="service" name="service"><option value="">Select a service...</option><option>Oil Change</option><option>Brakes</option><option>Engine Repair</option><option>AC / Heating</option><option>Diagnostics</option><option>Tires / Alignment</option><option>Other</option></select></div>
+          <div class="form-group"><label for="message">Year, Make &amp; Model</label><textarea id="message" name="message" placeholder="e.g. 2015 Honda Civic — check engine light on"></textarea></div>
+          <button type="submit" class="btn btn-primary">Request Appointment →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo"><div class="footer__logo-icon">W</div>Wayne's Garage Inc</div>
+          <p class="footer__tagline">Serving Philadelphia drivers with honest, quality auto repair since 1985.</p>
+        </div>
+        <div class="footer__col"><div class="footer__col-title">Services</div><ul><li><a href="#services">Oil Changes</a></li><li><a href="#services">Brakes</a></li><li><a href="#services">Engine Repair</a></li><li><a href="#services">Tires</a></li><li><a href="#services">Inspections</a></li></ul></div>
+        <div class="footer__col"><div class="footer__col-title">Company</div><ul><li><a href="#about">About Us</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div class="footer__col"><div class="footer__col-title">Hours &amp; Location</div><ul><li><a href="tel:+12155550199">(215) 555-0199</a></li><li><a href="#">Mon–Fri: 7:30am–6pm</a></li><li><a href="#">Sat: 8am–3pm</a></li><li><a href="#">Philadelphia, PA</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Wayne's Garage Inc. All rights reserved.</span>
+        <span class="footer__credit">Website redesign by <a href="https://pagelift.co" target="_blank" rel="noopener">PageLift</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 10); });
+  </script>
+</body>
+</html>

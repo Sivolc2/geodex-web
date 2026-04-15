@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Old School Diner — Classic American Comfort Food</title>
+  <meta name="description" content="Old School Diner serves up classic American comfort food made fresh daily. Breakfast all day, hearty lunches, and home-style dinners." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../template/style.css" />
+  <style>
+    :root {
+      --brand: #c0392b;
+      --brand-dark: #96281b;
+      --brand-light: #fdf2f2;
+    }
+    .btn-primary { box-shadow: 0 4px 14px rgba(192,57,43,0.35); }
+  </style>
+</head>
+<body>
+  <!-- PageLift Payment Banner -->
+  <div id="pl-banner" style="position:sticky;top:0;z-index:9999;background:#1e293b;color:#fff;text-align:center;padding:12px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;font-family:Inter,sans-serif;font-size:14px;box-shadow:0 2px 12px rgba(0,0,0,0.3);">
+    <span>&#128064; <strong>This is your free PageLift preview.</strong> Love what you see?</span>
+    <a href="https://buy.stripe.com/test_6oU7sKgPW62L4xY1khgUM00" target="_blank" rel="noopener" style="background:#22c55e;color:#fff;text-decoration:none;padding:8px 20px;border-radius:6px;font-weight:700;font-size:14px;white-space:nowrap;">&#x1F4B3; Pay $500 &mdash; Get It Live</a>
+    <button onclick="document.getElementById('pl-banner').style.display='none'" style="background:none;border:none;color:rgba(255,255,255,0.5);cursor:pointer;font-size:18px;line-height:1;padding:0 4px;" aria-label="Close">&times;</button>
+  </div>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">
+        <div class="nav__logo-icon">O</div>
+        Old School Diner
+      </a>
+      <ul class="nav__links">
+        <li><a href="#services">Menu</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Visit Us</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a href="tel:+15550001111" class="btn btn-outline">(555) 000-1111</a>
+        <a href="#contact" class="btn btn-primary">Order Now</a>
+      </div>
+      <button class="nav__hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Open 7 days a week · Breakfast served all day
+        </div>
+        <h1 class="hero__heading">
+          Real food, <em>real</em> flavor,<br/>just like grandma made it
+        </h1>
+        <p class="hero__subheading">
+          Old School Diner has been serving classic American comfort food for generations.
+          From fluffy pancakes to blue-plate specials — everything is made fresh, made with love,
+          and made to order. Dine in or call ahead.
+        </p>
+        <div class="hero__actions">
+          <a href="#services" class="btn btn-primary">See Our Menu</a>
+          <a href="tel:+15550001111" class="btn btn-outline">Call to Order · (555) 000-1111</a>
+        </div>
+        <div class="hero__trust">
+          <div class="hero__trust-avatars"><span>A</span><span>B</span><span>C</span><span>D</span></div>
+          Loved by locals since the beginning — come taste the difference
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__card">
+          <div class="hero__card-header">
+            <div class="hero__card-avatar"></div>
+            <div>
+              <div class="hero__card-name">Pat, Owner &amp; Head Cook</div>
+              <div class="hero__card-role">Diner Founder · Family Recipe Keeper</div>
+            </div>
+          </div>
+          <div class="hero__stat-grid">
+            <div class="hero__stat"><div class="hero__stat-value">🕗</div><div class="hero__stat-label">Open 7am–9pm Daily</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">All-Day</div><div class="hero__stat-label">Breakfast Served</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">100%</div><div class="hero__stat-label">Fresh Daily</div></div>
+            <div class="hero__stat"><div class="hero__stat-value">4.8★</div><div class="hero__stat-label">Google Rating</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="logos">
+    <div class="container">
+      <p class="logos__label">What we're known for</p>
+      <div class="logos__row">
+        <span class="logos__item">All-Day Breakfast</span>
+        <span class="logos__item">Blue Plate Specials</span>
+        <span class="logos__item">Homemade Pies</span>
+        <span class="logos__item">Fresh-Ground Coffee</span>
+        <span class="logos__item">Family Friendly</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services__header">
+        <span class="section-label">Our Menu</span>
+        <h2 class="section-heading">Comfort food done right</h2>
+        <p class="section-subheading">Made from scratch daily with quality ingredients and old-fashioned care. No shortcuts, no freezer bags — just real cooking.</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">🥞</div>
+          <h3 class="service-card__title">All-Day Breakfast</h3>
+          <p class="service-card__desc">Fluffy pancakes, farm-fresh eggs any style, thick-cut bacon, and home fries — served from open to close.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🥪</div>
+          <h3 class="service-card__title">Diner Sandwiches</h3>
+          <p class="service-card__desc">Classic club, patty melt, BLT, and grilled cheese — stacked high on fresh-baked bread with a side of hand-cut fries.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🍲</div>
+          <h3 class="service-card__title">Blue Plate Specials</h3>
+          <p class="service-card__desc">A rotating daily special that changes with the season — pot roast, chicken &amp; dumplings, meatloaf, and more.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🥧</div>
+          <h3 class="service-card__title">Homemade Pies &amp; Desserts</h3>
+          <p class="service-card__desc">Apple, peach, cherry, and chocolate cream pie baked fresh every morning. Save room — you'll want a slice.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">☕</div>
+          <h3 class="service-card__title">Fresh-Brewed Coffee &amp; Shakes</h3>
+          <p class="service-card__desc">Real drip coffee refilled as often as you like, and hand-spun milkshakes in classic flavors your kids will love.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🎉</div>
+          <h3 class="service-card__title">Group &amp; Party Dining</h3>
+          <p class="service-card__desc">Feeding a crowd? Call ahead and we'll get a section reserved for your family gathering, birthday, or team lunch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__visual">
+        <div class="about__image-wrap"><span class="about__image-placeholder">🍳</span></div>
+        <div class="about__badge">
+          <div class="about__badge-value">Homemade</div>
+          <div class="about__badge-label">Every Day,<br/>No Exceptions</div>
+        </div>
+      </div>
+      <div class="about__content">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-heading">A diner that still does it the old way</h2>
+        <p class="section-subheading">We opened because we believed the world needed more places where the food is real, the coffee is hot, and the staff knows your name. Nothing on our menu comes from a bag or a box.</p>
+        <ul class="about__list">
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>Made from scratch daily</strong> — every pie, every sauce, every side dish.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>Family-run</strong> — you'll probably meet us when you walk in the door.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>No minimums</strong> — come alone, come with 20 people, we've got room.</span></li>
+          <li class="about__list-item"><span class="about__list-icon">✓</span><span><strong>Kids eat free</strong> on Tuesdays with any adult entrée purchase.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials__header">
+        <span class="section-label">Reviews</span>
+        <h2 class="section-heading">What our regulars say</h2>
+        <p class="section-subheading" style="margin-inline:auto">We don't advertise much — we let the food speak for itself. Here's what people are saying.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"I've been coming here every Sunday morning for years. The pancakes are unreal, the coffee is always hot, and the staff treats you like family. There's no other breakfast spot like this."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">RL</div><div><div class="testimonial-card__name">Robert L.</div><div class="testimonial-card__title">Regular since day one</div></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"The blue plate special is something I genuinely look forward to every week. Last week it was pot roast with mashed potatoes — my grandmother's recipe couldn't compete."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">MS</div><div><div class="testimonial-card__name">Maria S.</div><div class="testimonial-card__title">Local resident</div></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">"Brought the whole office here for lunch. 14 people, no reservation, and they handled it like champs. Food was amazing and everyone left stuffed and happy."</p>
+          <div class="testimonial-card__author"><div class="testimonial-card__avatar">DK</div><div><div class="testimonial-card__name">Dan K.</div><div class="testimonial-card__title">Business customer</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container cta__inner">
+      <div class="cta__content">
+        <h2 class="cta__heading">Come in and taste for yourself</h2>
+        <p class="cta__subheading">We're open 7 days a week, 7am to 9pm. No reservations needed — but if you're bringing a group, give us a call and we'll have a table ready.</p>
+        <div class="cta__actions">
+          <a href="tel:+15550001111" class="btn btn-primary">📞 Call (555) 000-1111</a>
+          <a href="https://oldschooldiner.com/contact/" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.35)">Get Directions</a>
+        </div>
+      </div>
+      <div class="cta__form">
+        <div class="cta__form-title">Plan a Group Visit</div>
+        <form action="#" method="POST">
+          <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="Jane Smith" required /></div>
+          <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" /></div>
+          <div class="form-group"><label for="size">Party Size</label><select id="size" name="size"><option value="">How many guests?</option><option>2–5</option><option>6–10</option><option>11–20</option><option>20+</option></select></div>
+          <div class="form-group"><label for="message">Anything special?</label><textarea id="message" name="message" placeholder="Birthday, anniversary, dietary needs..."></textarea></div>
+          <button type="submit" class="btn btn-primary">Send Request →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo"><div class="footer__logo-icon">O</div>Old School Diner</div>
+          <p class="footer__tagline">Classic American comfort food, made from scratch every single day.</p>
+        </div>
+        <div class="footer__col"><div class="footer__col-title">Menu</div><ul><li><a href="#services">Breakfast</a></li><li><a href="#services">Sandwiches</a></li><li><a href="#services">Specials</a></li><li><a href="#services">Desserts</a></li></ul></div>
+        <div class="footer__col"><div class="footer__col-title">Visit</div><ul><li><a href="#about">Our Story</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div class="footer__col"><div class="footer__col-title">Hours &amp; Contact</div><ul><li><a href="tel:+15550001111">(555) 000-1111</a></li><li><a href="#">Mon–Sun: 7am–9pm</a></li><li><a href="#">Breakfast all day</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Old School Diner. All rights reserved.</span>
+        <span class="footer__credit">Website redesign by <a href="https://pagelift.co" target="_blank" rel="noopener">PageLift</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 10); });
+  </script>
+</body>
+</html>
