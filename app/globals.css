@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Tenant theme CSS vars — injected dynamically by RootLayout per tenant */
+:root {
+  --color-primary: #1a365d;
+  --color-accent: #38a169;
+  --color-background: #f8fafc;
+  --color-foreground: #1a202c;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-inter), Inter, Arial, Helvetica, sans-serif;
+}
+
+/* Utility: focus rings use accent color */
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
